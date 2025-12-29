@@ -1,0 +1,12 @@
+# .gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+.venvs/
+data/
+.ipynb_checkpoints/
+/resources/
+.idea
+*.iml
